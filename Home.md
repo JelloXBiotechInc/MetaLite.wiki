@@ -21,3 +21,13 @@ MetaLite software developed by JelloX Biotech Inc. is a Research Use Only (RUO) 
    * [Image tool](https://github.com/JelloXBiotechInc/MetaLite/wiki/Image-tool)
    * [Statistic](https://github.com/JelloXBiotechInc/MetaLite/wiki/Statistic)
 # Contant us
+- Official website:
+    - https://www.jellox.com/
+- Phone:
+    - +886-3-5620829
+- E-Mail:
+    - jarvislin@jellox.com
+    - changsy@jellox.com
+- Address:
+    - No. 66-5, Shengyi 5th Rd., Zhubei City, Hsinchu County 302041 , Taiwan (R.O.C.)
+    - 302041 新竹縣竹北市生醫五路66之5號

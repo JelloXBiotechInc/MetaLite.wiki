@@ -1,1 +1,12 @@
- * [Main operation](https://github.com/JelloXBiotechInc/MetaLite/wiki/5.-Main-operation)
+ * Home
+   * [Quick start](https://github.com/JelloXBiotechInc/MetaLite/wiki/Quick-start)
+   * [Supporting file format](https://github.com/JelloXBiotechInc/MetaLite/wiki/Supporting-file-format)
+   * [Installing](https://github.com/JelloXBiotechInc/MetaLite/wiki/Installing)
+   * [Overview](https://github.com/JelloXBiotechInc/MetaLite/wiki/Overview)
+   * [Tools](https://github.com/JelloXBiotechInc/MetaLite/wiki/Tools)
+   * [Main operation](https://github.com/JelloXBiotechInc/MetaLite/wiki/Main-operation)
+   * [Function Detail](https://github.com/JelloXBiotechInc/MetaLite/wiki/Function-Detail)
+   * [AI analysis](https://github.com/JelloXBiotechInc/MetaLite/wiki/AI-analysis)
+   * [Image tool](https://github.com/JelloXBiotechInc/MetaLite/wiki/Image-tool)
+   * [Statistic](https://github.com/JelloXBiotechInc/MetaLite/wiki/Statistic)
+ * [Contant us](https://github.com/JelloXBiotechInc/MetaLite/wiki/Contant-us)

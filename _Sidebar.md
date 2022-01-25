@@ -1,4 +1,4 @@
- * Home
+ * [Home](https://github.com/JelloXBiotechInc/MetaLite/wiki)
    * [Quick start](https://github.com/JelloXBiotechInc/MetaLite/wiki/Quick-start)
    * [Supporting file format](https://github.com/JelloXBiotechInc/MetaLite/wiki/Supporting-file-format)
    * [Installing](https://github.com/JelloXBiotechInc/MetaLite/wiki/Installing)

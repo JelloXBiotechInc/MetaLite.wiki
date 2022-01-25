@@ -1,9 +1,3 @@
-<img src="https://i.imgur.com/fYxK32e.png" data-canonical-src="https://i.imgur.com/fYxK32e.png" width="120" />
-<br/>
-JelloX Biotech Inc.
-
-# MetaLite User’s Guide
-
 ## **Quick start**
 If you want to quick know how to operate MetaLite, you can unfold this section and follow the instruction below.
 

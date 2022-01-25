@@ -1,4 +1,3 @@
-## **Quick start**
 If you want to quick know how to operate MetaLite, you can unfold this section and follow the instruction below.
 
 

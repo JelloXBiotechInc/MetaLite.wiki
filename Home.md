@@ -10,5 +10,5 @@ MetaLite software developed by JelloX Biotech Inc. is a Research Use Only (RUO) 
 </div>
 
 # MetaLite User’s Guide
-* [Quick start](https://github.com/JelloXBiotechInc/MetaLite/wiki/MetaLite-User%E2%80%99s-Guide)
+* [Quick start](https://github.com/JelloXBiotechInc/MetaLite/wiki/Quick-start)
 * 

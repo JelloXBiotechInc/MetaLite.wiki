@@ -9,7 +9,7 @@ MetaLite-Community software developed by JelloX Biotech Inc. is a Research Use O
 <img src="https://i.imgur.com/fiCjVMt.png" width="70%" />
 </div>
 
-# MetaLite User’s Guide
+# MetaLite-Community User’s Guide
    * [Quick start](https://github.com/JelloXBiotechInc/MetaLite/wiki/Quick-start)
    * [Supporting file format](https://github.com/JelloXBiotechInc/MetaLite/wiki/Supporting-file-format)
    * [Installing](https://github.com/JelloXBiotechInc/MetaLite/wiki/Installing)

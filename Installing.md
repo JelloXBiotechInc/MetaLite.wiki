@@ -1,7 +1,7 @@
 This chapter contains information of installing the MetaLite software
 
 # Before You Start
-Review the information in this section prior to installing MetaLite.
+Review the information in this section prior to installing MetaLite-Community.
 
 # Requirements
 

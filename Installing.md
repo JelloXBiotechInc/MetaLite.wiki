@@ -15,7 +15,7 @@ GPU
  - Lower then NVIDIA GeForce® RTX 20 Series
 
 # Installation 
-To install MetaLite, follow these steps:
+To install MetaLite-Community, follow these steps:
 
 1.	Ensure you are logged into Windows as a user with administrative privileges.
 2.	Double-click “My Computer” or open “Windows Explorer” and navigate to the MetaLite installer file. (Please [subscribe MetaLite](https://jarvislin1.wixsite.com/metalitesubscribe) or [contact us](https://jellox.com/#contact).)
